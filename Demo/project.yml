@@ -1,0 +1,26 @@
+name: BrushStrokeDemo
+options:
+  bundleIdPrefix: com.fawadjawaid
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  BrushStrokeDemo:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources/BrushStrokeDemo
+    dependencies:
+      - package: BrushStrokeKit
+    info:
+      path: Sources/BrushStrokeDemo/Info.plist
+      properties:
+        UILaunchScreen: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fawadjawaid.BrushStrokeDemo
+        SWIFT_VERSION: "5.10"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: NO
+packages:
+  BrushStrokeKit:
+    path: ..

@@ -1,0 +1,5 @@
+.build/
+.swiftpm/
+Demo/BrushStrokeDemo.xcodeproj/
+DerivedData/
+.DS_Store
