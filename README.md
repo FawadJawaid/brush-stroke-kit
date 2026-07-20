@@ -2,9 +2,11 @@
 
 A small Swift package that turns raw touch or Apple Pencil samples into a smooth, variable width brush stroke, the kind of problem behind any natural drawing app.
 
-I built this for one reason: I was applying for the iOS Engineering Manager role at Procreate, a role that explicitly asks for 40 to 60 percent hands on coding time in Swift, at a company built entirely around getting this exact problem right. Talking about my Swift background in a cover letter felt like the wrong way to make that case. Writing the actual algorithm felt like the right one.
+I built this for one reason: I was applying for the iOS Engineering Manager role at Procreate, a role that explicitly asks for 40 to 60 percent hands on coding time in Swift. Talking about my Swift background in a cover letter felt like the wrong way to make that case. Writing the actual algorithm felt like the right one.
 
-This is not a Procreate clone and isn't affiliated with Procreate in any way. It's a focused study of one problem their product is famous for solving well.
+To be clear about where the framing below comes from: neither Procreate's job posting nor their own site says anything about brush engines, pressure sensitivity, or Apple Pencil latency, I checked both before writing this. The connection to their product is my own read, based on Procreate's public reputation (App Store features, an Apple Design Award, reviews that specifically call out its brush feel and low latency Pencil response) as a drawing app built around getting exactly this right, not something they stated themselves.
+
+This is not a Procreate clone and isn't affiliated with Procreate in any way. It's a focused study of a problem I believe their product is known for solving well.
 
 ## What it does
 
