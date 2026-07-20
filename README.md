@@ -2,11 +2,9 @@
 
 A small Swift package that turns raw touch or Apple Pencil samples into a smooth, variable width brush stroke, the kind of problem behind any natural drawing app.
 
-I built this for one reason: I was applying for the iOS Engineering Manager role at Procreate, a role that explicitly asks for 40 to 60 percent hands on coding time in Swift. Talking about my Swift background in a cover letter felt like the wrong way to make that case. Writing the actual algorithm felt like the right one.
+I've long admired Procreate's brush engine, the way a stroke actually feels natural under a Pencil rather than mechanical, and wanted to understand that problem by building a small piece of it myself, rather than just admiring it from the outside. That's a personal read on their public reputation (App Store features, an Apple Design Award, reviews that specifically call out the brush feel and low latency Pencil response), not anything Procreate has said or confirmed themselves.
 
-To be clear about where the framing below comes from: neither Procreate's job posting nor their own site says anything about brush engines, pressure sensitivity, or Apple Pencil latency, I checked both before writing this. The connection to their product is my own read, based on Procreate's public reputation (App Store features, an Apple Design Award, reviews that specifically call out its brush feel and low latency Pencil response) as a drawing app built around getting exactly this right, not something they stated themselves.
-
-This is not a Procreate clone and isn't affiliated with Procreate in any way. It's a focused study of a problem I believe their product is known for solving well.
+This is not a Procreate clone and isn't affiliated with Procreate in any way. It's a focused study of a problem their product is publicly known for solving well.
 
 ## What it does
 
@@ -55,4 +53,4 @@ Both of those are one afternoon on a borrowed device away from being closed, and
 
 ## What I'd do next
 
-Two things I didn't have time for before applying, but would be the natural next steps: pencil azimuth and altitude (tilt) affecting stroke shape the way a real nib does, and a second width model based on `Rust` or `C` for a head to head performance comparison against the Swift implementation, in the spirit of the "alternate paradigms to Swift" interest mentioned in the job posting.
+Two natural extensions I haven't gotten to yet: pencil azimuth and altitude (tilt) affecting stroke shape the way a real nib does, and a second width model in Rust or C, mostly because I enjoy comparing how a problem like this feels in a language with different tradeoffs to Swift's.
