@@ -36,7 +36,20 @@ cd Demo && xcodegen generate        # generates BrushStrokeDemo.xcodeproj
 open Demo/BrushStrokeDemo.xcodeproj # build and run on a simulator or a real iPad with Apple Pencil
 ```
 
-The iOS demo has been built and launched on an iPad Pro simulator as part of putting this together. Drawing an actual stroke with a mouse in the simulator, or a finger and Pencil on a real device, is best checked by hand rather than screenshotted here.
+## What's actually been verified, and what hasn't
+
+I don't own an iPad or Apple Pencil, so I want to be precise about what this has and hasn't been checked against, rather than let the words "pressure and speed sensitive" imply more than is true.
+
+Verified:
+- The smoothing and geometry algorithms themselves, with unit tests covering correctness (collinearity, exact pass through of original points) and performance on a 1000 point stroke.
+- The rendered demo image above, generated directly from that same algorithm code.
+- The iOS app target: builds cleanly, installs, and launches without crashing on an iPad Pro simulator.
+
+Not yet verified:
+- Real Apple Pencil force data. The simulator has no physical pressure sensor, so `touchesMoved` never receives a genuine force curve there, only a synthetic fallback in `CanvasView.strokePoint(from:)`. Whether the width model feels right under an actual Pencil, with its real pressure curve and sampling rate, is untested.
+- Live touch drawing end to end. The screenshot above shows the app's initial state, not a stroke being drawn, driving a real drag gesture in the simulator from this environment would need accessibility permissions I didn't grant myself.
+
+Both of those are one afternoon on a borrowed device away from being closed, and would be my first step before treating this as more than a proof of concept.
 
 ## What I'd do next
 
